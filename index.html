@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamadou Altine Sow - Portfolio ESTM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MAS<span>.Dev</span></div>
+            
+            <input type="checkbox" id="chk">
+            <label for="chk" class="show-menu-btn">Menu ☰</label>
+
+            <ul class="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <label for="chk" class="hide-menu-btn">Fermer ✕</label>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <p class="intro-text">Bienvenue sur mon portfolio</p>
+                <h1>MAMADOU ALTINE <span class="highlight">SOW</span></h1>
+                <p class="subtitle">Étudiant en Licence 1 GLAR à l'ESTM</p>
+                <div class="hero-btns">
+                    <a href="#projets" class="btn-main">Découvrir mes projets</a>
+                    <a href="#contact" class="btn-sub">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="about-flex">
+                <div class="about-img">
+                    <img src="images/images:photo-profil.jpg" alt="Mamadou Altine Sow" class="profile-pic">
+                </div>
+                <div class="about-text">
+                    <p>Je suis un étudiant rigoureux, passionné par le développement et les infrastructures réseaux.</p>
+                    
+                    <div class="skills-section">
+                        <div class="skill"><span>HTML/CSS</span><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+                        <div class="skill"><span>Langage C</span><div class="bar"><div class="fill" style="width:75%"></div></div></div>
+                        <div class="skill"><span>Réseau</span><div class="bar"><div class="fill" style="width:60%"></div></div></div>
+                        <div class="skill"><span>Python</span><div class="bar"><div class="fill" style="width:55%"></div></div></div>
+                        <div class="skill"><span>JavaScript</span><div class="bar"><div class="fill" style="width:45%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="projects-bg">
+            <div class="container">
+                <h2 class="section-title">Mes 4 Projets</h2>
+                <div class="projects-grid">
+                    <article class="p-card">
+                        <img src="images/images:projet2.png" alt="Calculateur">
+                        <div class="p-info">
+                            <span class="tag">C</span>
+                            <h3>Calculateur de Salaire</h3>
+                            <p>Algorithme complet de gestion de paie.</p>
+                        </div>
+                    </article>
+                    <article class="p-card">
+                        <img src="images/PHOTO-2026-03-07-11-04-14.jpg" alt="Réseau">
+                        <div class="p-info">
+                            <span class="tag">Réseau</span>
+                            <h3>Architecture LAN</h3>
+                            <p>Configuration de switches et routeurs (Cisco).</p>
+                        </div>
+                    </article>
+                    <article class="p-card">
+                        <img src="images/PHOTO-2026-03-07-10-56-05.jpg" alt="Messagerie">
+                        <div class="p-info">
+                            <span class="tag">HTML /CSS</span>
+                            <h3>Site de vente</h3>
+                            <p>site de vente en ligne de mes produits.</p>
+                        </div>
+                    </article>
+                    <article class="p-card">
+                        <img src="images/images.jpeg" alt="Web">
+                        <div class="p-info">
+                            <span class="tag">web</span>
+                            <h3>Site de formulaire</h3>
+                        
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <div class="contact-box">
+                <h2 class="section-title">Contact</h2>
+                <p class="contact-detail">ADRESSSE: Ouest Foire, Dakar | NUM: +221 78 167 76 93 | EMAIL: mamadou.altine.sow@estm-dakar.sn</p>
+                <form>
+                    <input type="text" placeholder="Nom complet" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <button type="submit" class="btn-main full">Envoyer le message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Mamadou Altine Sow - ESTM Dakar</p>
+        <a href="#accueil" class="back-link">↑ Retour en haut</a>
+    </footer>
+
+</body>
+</html>
